@@ -2,7 +2,7 @@
 
 # Hi, I'm Mehdi (مهدی رجبی)
 
-AI engineer at HCTLink and full-stack developer from Iran. I build websites, web apps, Android apps and Telegram bots, mostly Next.js + TypeScript and Python/Django, with a side of PHP/WordPress when the job calls for it. Alongside the day job I run LOOMDEV and take freelance projects.
+AI engineer at HCTLinked and full-stack developer from Iran. I build websites, web apps, Android apps and Telegram bots, mostly Next.js + TypeScript and Python/Django, with a side of PHP/WordPress when the job calls for it. Alongside the day job I run LOOMDEV and take freelance projects.
 
 I work with AI daily. It helps me move fast; I still write and ship the final code myself. My own projects go further than that: agent loops and multi-agent systems that I design and run on my own machines.
 
@@ -19,7 +19,7 @@ I work with AI daily. It helps me move fast; I still write and ship the final co
 
 ## Now
 
-- Building AI tools for executive search at HCTLink: screening CVs against briefs, rating technical interview answers, with a human making the final call.
+- Building AI tools for executive search at HCTLinked: screening CVs against briefs, rating technical interview answers, with a human making the final call.
 - Shipping Linux Clinic in weekly releases. Currently at v0.3.0 on crates.io, with the next release adding native .deb/.rpm packages.
 - Taking freelance projects through LOOMDEV. Every WordPress site I build uses a custom theme I write myself, never a premade template.
 
