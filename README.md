@@ -2,7 +2,7 @@
 
 # Hi, I'm Mehdi
 
-Full-stack developer from Iran. I build websites, web apps, Android apps and Telegram bots, mostly Next.js + TypeScript, with a side of PHP/WordPress when the job calls for it.
+AI engineer at HCTLink and full-stack developer from Iran. I build websites, web apps, Android apps and Telegram bots, mostly Next.js + TypeScript, with a side of PHP/WordPress when the job calls for it. Alongside the day job I run LOOMDEV and take freelance projects.
 
 I work with AI daily. It helps me move fast; I still write and ship the final code myself. My own projects go further than that: agent loops and multi-agent systems that I design and run on my own machines.
 
@@ -31,10 +31,12 @@ I work with AI daily. It helps me move fast; I still write and ship the final co
 
 | Project | What it is | Status |
 |---|---|---|
+| **Linux Clinic** | A health checkup for Linux systems, written in Rust. 22 checks, a 0-100 score where every deduction states its reason, dry-run fixes with undo | [live](https://linux-clinic.vercel.app) · [repo](https://github.com/sudoRmMyLife/linux-clinic) |
+| **FrontDesk** | Multi-tenant SaaS for service businesses: bookings, invoices, a client panel. Django, with a security test suite | [live demo](https://loomdev.pythonanywhere.com) |
 | **LOOMDEV** | My portfolio, bilingual (EN/FA), built in Next.js | [live](https://loomdev.vercel.app) |
 | **MV Anabolic** | Client site, scientific reference + store (WordPress/WooCommerce) | [live](https://mvanabolic.com) · [case study](https://loomdev.vercel.app/en/projects/mv-anabolic) |
 | **Pocket Ops** | I run my AI coding agents from Telegram: prompts, screenshots, desktop control, voice notes. Self-hosted, about 1,100 lines of Node.js, zero cloud | [case study](https://loomdev.vercel.app/en/projects/pocket-ops) |
-| **Eden Hub** | Multi-agent lab in Rust. Builders work in parallel, critics review the merged output, one leader answers. Desktop and terminal apps, about 6,000 lines | [case study](https://loomdev.vercel.app/en/projects/eden-hub) |
+| **Eden** | Multi-agent lab in Rust. Builders work in parallel, critics review the merged output, one leader answers. Desktop and terminal apps, about 6,000 lines | [case study](https://loomdev.vercel.app/en/projects/eden) |
 | **Selvage** | Bilingual tech-gadget shop + configurator | [case study](https://loomdev.vercel.app/en/projects/selvage) |
 
 ## Stats
@@ -54,7 +56,7 @@ I work with AI daily. It helps me move fast; I still write and ship the final co
 
 ## Random bits
 
-- The banner at the top is a hand-drawn SVG, moon, rain, and a neon sign that won't sit still.
+- The banner at the top is a hand-built animated SVG: rain, twinkling windows, a flickering neon sign, and a cat that keeps watch over the skyline.
 - I can run a full Linux desktop from Telegram. Voice commands included. No cloud in between.
 - Persian is my first language, so everything I ship handles RTL properly.
 - Open to remote contract work. WordPress/WooCommerce builds, Telegram bots and technical SEO audits are the usual way in.
