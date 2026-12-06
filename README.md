@@ -1,4 +1,4 @@
-<img src="./assets/banner.svg" width="100%" alt="Anime night-city banner, moon, rain and a glowing LOOMDEV neon sign" />
+<img src="./assets/banner.svg?v=3" width="100%" alt="Anime night-city banner, moon, rain and a glowing LOOMDEV neon sign" />
 
 # Hi, I'm Mehdi
 
