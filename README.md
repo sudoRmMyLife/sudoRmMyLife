@@ -48,7 +48,7 @@ I work with AI daily. It helps me move fast; I still write and ship the final co
 
 ## By the numbers
 
-4 crates published on crates.io · 305 tests in Linux Clinic, green across six distros in CI · about 6,000 lines of Rust in Eden · one Telegram bot that runs my whole desktop
+4 crates published on crates.io · 637 tests in Linux Clinic, green across six distros in CI · about 6,000 lines of Rust in Eden · one Telegram bot that runs my whole desktop
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/sudoRmMyLife/sudoRmMyLife/output/github-snake-dark.svg" alt="Contribution graph snake" />
