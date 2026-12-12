@@ -9,7 +9,7 @@ I work with AI daily. It helps me move fast; I still write and ship the final co
 **Open to remote contract work.** Websites, WooCommerce stores, Telegram bots and technical SEO audits are the usual way in. Packages and a free site check live in my bot: [LOOMDEV client bot](https://t.me/loomdev_client_bot?start=github).
 
 **Find me:**
-- Portfolio: [loomdev.vercel.app](https://loomdev.vercel.app)
+- Portfolio: [mehdirajabi.cv](https://mehdirajabi.cv)
 - LinkedIn: [Mehdi Rajabi](https://www.linkedin.com/in/mehdi-rajabi-989aaa449)
 - Email: [imehdi.rb@proton.me](mailto:imehdi.rb@proton.me)
 - Telegram: [@DrowningDeeper](https://t.me/DrowningDeeper)
@@ -38,13 +38,13 @@ I work with AI daily. It helps me move fast; I still write and ship the final co
 
 | Project | What it is | Status |
 |---|---|---|
-| **Eden** | Multi-agent lab in Rust. Builders work in parallel, critics review the merged output, one leader answers. Desktop and terminal apps, about 6,000 lines | [case study](https://loomdev.vercel.app/en/projects/eden) |
+| **Eden** | Multi-agent lab in Rust. Builders work in parallel, critics review the merged output, one leader answers. Desktop and terminal apps, about 6,000 lines | [case study](https://mehdirajabi.cv/en/projects/eden) |
 | **Linux Clinic** | A health checkup for Linux systems, written in Rust. 22 checks, a 0-100 score where every deduction states its reason, dry-run fixes with undo | [live](https://linux-clinic.vercel.app) · [repo](https://github.com/sudoRmMyLife/linux-clinic) · [crates.io](https://crates.io/crates/clinic) |
 | **FrontDesk** | Multi-tenant SaaS for service businesses: bookings, invoices, a client panel. Django, with a security test suite | [live demo](https://loomdev.pythonanywhere.com) |
-| **Pocket Ops** | I run my AI coding agents from Telegram: prompts, screenshots, desktop control, voice notes. Self-hosted, about 1,100 lines of Node.js, zero cloud | [case study](https://loomdev.vercel.app/en/projects/pocket-ops) |
-| **MV Anabolic** | Client site, scientific reference + store (WordPress/WooCommerce) | [live](https://mvanabolic.com) · [case study](https://loomdev.vercel.app/en/projects/mv-anabolic) |
-| **Selvage** | Bilingual tech-gadget shop + configurator | [case study](https://loomdev.vercel.app/en/projects/selvage) |
-| **LOOMDEV** | My portfolio, bilingual (EN/FA), built in Next.js | [live](https://loomdev.vercel.app) |
+| **Pocket Ops** | I run my AI coding agents from Telegram: prompts, screenshots, desktop control, voice notes. Self-hosted, about 1,100 lines of Node.js, zero cloud | [case study](https://mehdirajabi.cv/en/projects/pocket-ops) |
+| **MV Anabolic** | Client site, scientific reference + store (WordPress/WooCommerce) | [live](https://mvanabolic.com) · [case study](https://mehdirajabi.cv/en/projects/mv-anabolic) |
+| **Selvage** | Bilingual tech-gadget shop + configurator | [case study](https://mehdirajabi.cv/en/projects/selvage) |
+| **LOOMDEV** | My portfolio, bilingual (EN/FA), built in Next.js | [live](https://mehdirajabi.cv) |
 
 ## By the numbers
 
