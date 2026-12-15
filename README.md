@@ -53,11 +53,3 @@ I work with AI daily. It helps me move fast; I still write and ship the final co
 <div align="center">
   <img src="https://raw.githubusercontent.com/sudoRmMyLife/sudoRmMyLife/output/github-snake-dark.svg" alt="Contribution graph snake" />
 </div>
-
----
-
-## Random bits
-
-- The banner at the top is a hand-built animated SVG: rain, twinkling windows, a flickering neon sign, and a cat that keeps watch over the skyline.
-- I can run a full Linux desktop from Telegram. Voice commands included. No cloud in between.
-- Persian is my first language, so everything I ship handles RTL properly.
